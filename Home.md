@@ -12,4 +12,4 @@ SwARM est un projet à but artistique, composé d'un essaim de robots (plusieurs
 L'objectif de ce wiki est de présenter les aspects techniques au long de la réalisation du projet.
 
 ### Architecture du système
-![SwARM_architecture.svg](/uploads/e4f10388daf5f0f160f7da2187ffefc4/SwARM_architecture.svg)
+[[SwARMarchitecture.svg]]
