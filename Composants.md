@@ -16,7 +16,6 @@
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | IC chargeur de batterie | | | |
 |Alimentation | | | |
-|MOSFET pour LED | | | |
 |Fusible Alimentation| | | |
 
 
