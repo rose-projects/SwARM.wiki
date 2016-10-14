@@ -4,7 +4,7 @@
 
 |  Nom  |  Prix  | Description | Référence fournisseur |
 | -------- | ------ |---------------- |------------------------------ |
-| Batterie | 1.98€ | Li-Ion 1S (3.7V) 6000mAh | [site français](https://jr-international.fr/batterie-rechargeable-18650-3,7v_18650PA_itm_french_EUR___YES.html?gclid=CjwKEAjw-Oy_BRDg4Iqok57a4kcSJADsuDK178SHd9Z6K7n_4EAE11950CDegJ4qPp-ijGJRPcUr6hoCjWXw_wcB) |
+| Batterie | 14.06 € | Li-Ion 1S (3.7V) 2050mAh | [Farnell 2401856](http://fr.farnell.com/bak/103456a-1s-3m/batterie-lithium-ion-3-7v-2050/dp/2401856) |
 | Contrôleur | 2.90€ HT  | STM32F103C6 72MHz Cortex-M3, 10KB RAM,  32KB Flash, 48pin | [Farnell 2060890](http://fr.farnell.com/stmicroelectronics/stm32f103c6t7a/mcu-32bit-cortex-m3-72mhz-lqfp/dp/2060890) |
 | Moteur | 0.69$ | Moto-réducteur 3-12V | [aliexpress](https://fr.aliexpress.com/item/1x-DC3V-6V-DC-Geared-Motor-TT-For-Robot-Smart-Car-Chassis-DIY-Anti-interference/32593375973.html?spm=2114.06010108.3.95.89hJnt&ws_ab_test=searchweb0_0,searchweb201602_1_10056_10065_10068_10055_10054_112_10069_10059_110_111_10073_10017_10072_109_10070_108_10060_10061_10052_10062_10053_10050_10051,searchweb201603_6&btsid=ff1fda5a-ce82-44a7-a678-67c5ac898d47) |
 | Pont en H | 1,36€ | Pont en H double 1.5A  7V max | [Farnell 2115235] (http://fr.farnell.com/texas-instruments/drv8835dssr/driver-motor-dual-h-bridge-12son/dp/2115235) |
@@ -15,4 +15,3 @@
 | IC chargeur de batterie | 0,848 € | TI BQ2057CTS : 15V input, 4.2V / 2A charge, TSSOP-8 |[Farnell](http://fr.farnell.com/texas-instruments/bq2057cts/chargeur-batterie-li-ion-pol-2a/dp/2492081) |
 | Transistor IC |  0,739 €  | FZT788B  Transistor simple bipolaire (BJT), PNP, 15 V, 100 MHz, 2 W, -3 A, 500 hFE | [Farnell](http://fr.farnell.com/diodes-inc/fzt788b/transistor-pnp-boitier-sot-223/dp/9526625)
 |Alimentation | | EN ATTENTE DU COURS | |
-|Fusible Alimentation| | | |
