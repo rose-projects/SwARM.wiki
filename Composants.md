@@ -16,12 +16,3 @@
 | Transistor IC |  0,739 €  | FZT788B  Transistor simple bipolaire (BJT), PNP, 15 V, 100 MHz, 2 W, -3 A, 500 hFE | [Farnell](http://fr.farnell.com/diodes-inc/fzt788b/transistor-pnp-boitier-sot-223/dp/9526625)
 |Alimentation | | EN ATTENTE DU COURS | |
 |Fusible Alimentation| | | |
-
-
-### Commentaires d'Alexis
-
-- Pour les batteries, quand on regarde les évaluations des batteries de ce même vendeur, par exemple : http://bit.ly/2e0GdgD qui sont des batteries de 9900mAh et qui en fait ne font que 1000mAh, je suis un peu inquiet !
-- Comment comptez-vous faire les roues codeuses ?
-
-### Réponses de Paul
-- Pour ce qui est des roues codeuses Arnaud a pensé à faire un système ingénieux avec à base de LED infrarouge et capteur infrarouge qui permettrait de compter les pics de lumières sur le capteur (fluctuations faite par des ailettes sur un pignon de roue).
