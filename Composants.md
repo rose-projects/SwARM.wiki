@@ -12,6 +12,5 @@
 | Roue codeuse | 0.21€ + 0.13€ HT | LED IR radiale + Phototransistor IR 3mm | [Farnell 2449720](http://fr.farnell.com/kingbright/km-4457f3c/ir-emitter-1-6v-940nm-thd/dp/2449720), [Farnell 1716708](http://fr.farnell.com/multicomp/oft-3301/phototransistor-3-0mm-round/dp/1716708) |
 | Magnétomètre | 1.10€ | MAG3110 magnétomètre 3 axes | [Digikey](http://www.digikey.fr/product-detail/fr/freescale-semiconductor-nxp/MAG3110FCR1/MAG3110FCR1CT-ND/3524267) |
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
-| IC chargeur de batterie | 0,848 € | TI BQ2057CTS : 15V input, 4.2V / 2A charge, TSSOP-8 |[Farnell](http://fr.farnell.com/texas-instruments/bq2057cts/chargeur-batterie-li-ion-pol-2a/dp/2492081) |
-| Transistor IC |  0,739 €  | FZT788B  Transistor simple bipolaire (BJT), PNP, 15 V, 100 MHz, 2 W, -3 A, 500 hFE | [Farnell](http://fr.farnell.com/diodes-inc/fzt788b/transistor-pnp-boitier-sot-223/dp/9526625)
+| IC chargeur | 0.62€ HT | MCP73834 chargeur Li-Ion 1S 1A | [Farnell 1332162](http://fr.farnell.com/microchip/mcp73834-fci-un/controleur-de-charge-li-ion-li/dp/1332162) |
 |Alimentation | | EN ATTENTE DU COURS | |
