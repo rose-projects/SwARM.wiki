@@ -1,4 +1,4 @@
 # SwARM
 #### Swaggy Artistic Robots Matrix
-## L'Equipe
+## L'équipe
 ### aka SwARM Corp
