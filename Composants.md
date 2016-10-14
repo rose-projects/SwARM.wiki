@@ -13,6 +13,7 @@
 | Magnétomètre | 1.10€ | MAG3110 magnétomètre 3 axes | [Digikey](http://www.digikey.fr/product-detail/fr/freescale-semiconductor-nxp/MAG3110FCR1/MAG3110FCR1CT-ND/3524267) |
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | IC chargeur de batterie | 0,848 € | TI BQ2057CTS : 15V input, 4.2V / 2A charge, TSSOP-8 |[Farnell](http://fr.farnell.com/texas-instruments/bq2057cts/chargeur-batterie-li-ion-pol-2a/dp/2492081) |
+| Transistor IC |  0,739 €  | FZT788B  Transistor simple bipolaire (BJT), PNP, 15 V, 100 MHz, 2 W, -3 A, 500 hFE | [Farnell](http://fr.farnell.com/diodes-inc/fzt788b/transistor-pnp-boitier-sot-223/dp/9526625)
 |Alimentation | | EN ATTENTE DU COURS | |
 |Fusible Alimentation| | | |
 
