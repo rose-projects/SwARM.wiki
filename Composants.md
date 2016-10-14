@@ -15,7 +15,7 @@
 | Magnétomètre | 1.10€ | MAG3110 magnétomètre 3 axes | [Digikey](http://www.digikey.fr/product-detail/fr/freescale-semiconductor-nxp/MAG3110FCR1/MAG3110FCR1CT-ND/3524267) |
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | IC chargeur de batterie | | | |
-|Alimentation | | | |
+|Alimentation | | EN ATTENTE DU COURS | |
 |Fusible Alimentation| | | |
 
 
