@@ -1,5 +1,8 @@
 # SwARM
 #### Swaggy Artistic Robots Matrix
+
+![SwARM Logo](https://hackster.imgix.net/uploads/attachments/210189/SwARM%20Logo%20HD2.png)
+
 ## Accueil
 
 * [Présentation de l'équipe](team)
