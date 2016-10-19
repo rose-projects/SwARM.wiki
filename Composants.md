@@ -12,4 +12,8 @@
 | Roue codeuse | 0.21€ + 0.13€ HT | LED IR radiale + Phototransistor IR 3mm | [Farnell 2449720](http://fr.farnell.com/kingbright/km-4457f3c/ir-emitter-1-6v-940nm-thd/dp/2449720), [Farnell 1716708](http://fr.farnell.com/multicomp/oft-3301/phototransistor-3-0mm-round/dp/1716708) |
 | Magnétomètre | 1.10€ | MAG3110 magnétomètre 3 axes | [Digikey](http://www.digikey.fr/product-detail/fr/freescale-semiconductor-nxp/MAG3110FCR1/MAG3110FCR1CT-ND/3524267) |
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
-|Alimentation | | buck 5V->3.3V (en attente du cours) | |
+| Alimentation | | buck 5V->3.3V (en attente du cours) | |
+| Connecteur moteurs | | + codeuses : micromatch 8 ? | |
+| Connecteur LED | | 2x micromatch4 | |
+| Connecteur batterie | | + tension batterie et recharge : micromatch 10 ? | |
+| Connecteur recharge | | ? | |
