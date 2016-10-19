@@ -1,12 +1,13 @@
 # SwARM
+
 [[SwARMlogo.png]]
 #### Swaggy Artistic Robots Matrix.
 
-## Accueil
+## Sommaire
 
-* [Présentation de l'équipe](team)
 * [PSSC](pssc)
 * [Choix des composants](composants)
+* [Fiches techniques](datasheets)
 
 ### Présentation du Projet
 
