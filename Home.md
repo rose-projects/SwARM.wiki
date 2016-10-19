@@ -1,7 +1,7 @@
+[[SwARMlogo.png]]
+
 # SwARM
 #### Swaggy Artistic Robots Matrix
-
-[[SwARMlogo.png]]
 
 ## Accueil
 
