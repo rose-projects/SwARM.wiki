@@ -1,6 +1,7 @@
 # SwARM
-#### Swaggy Artistic Robots Matrix
-## Components
+#### Swaggy Artistic Robots Matrix.
+
+## Composants
 
 |  Nom  |  Prix  | Description | Référence fournisseur |
 | -------- | ------ |---------------- |------------------------------ |
