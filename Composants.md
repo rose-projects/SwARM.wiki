@@ -5,7 +5,7 @@
 |  Nom  |  Prix  | Description | Référence fournisseur |
 | -------- | ------ |---------------- |------------------------------ |
 | Batterie | 13.90€ | Batterie externe 5600mAh sortie 5V/1A | [batterieexterne.com](http://www.batterieexterne.com/Batterie-Externe-portable-en-metal-5600mAh) |
-| Contrôleur | 2.79€ HT  | STM32F302R6T6  Microcontrôleur 32 bits, À usage général, ARM Cortex-M4, 72 MHz, 32 KB, 16 KB, 64 Broche(s), LQFP | [Farnell 2060890](http://fr.farnell.com/stmicroelectronics/stm32f302r6t6/mcu-32-bits-cortex-m4-72mhz-lqfp/dp/2424421) |
+| Contrôleur | 2.79€ HT  | STM32F302R6T6 72 MHz, 32KB Flash, 16KB RAM | [Farnell 2060890](http://fr.farnell.com/stmicroelectronics/stm32f302r6t6/mcu-32-bits-cortex-m4-72mhz-lqfp/dp/2424421) |
 | Moteur | 0.69$ | Moto-réducteur 3-12V | [aliexpress](https://fr.aliexpress.com/item/1x-DC3V-6V-DC-Geared-Motor-TT-For-Robot-Smart-Car-Chassis-DIY-Anti-interference/32593375973.html?spm=2114.06010108.3.95.89hJnt&ws_ab_test=searchweb0_0,searchweb201602_1_10056_10065_10068_10055_10054_112_10069_10059_110_111_10073_10017_10072_109_10070_108_10060_10061_10052_10062_10053_10050_10051,searchweb201603_6&btsid=ff1fda5a-ce82-44a7-a678-67c5ac898d47) |
 | Pont en H | 1.36€ HT | Pont en H double 1.5A  7V max | [Farnell 2115235] (http://fr.farnell.com/texas-instruments/drv8835dssr/driver-motor-dual-h-bridge-12son/dp/2115235) |
 | LED RGB | 1.85$ for 8 | APA102 bande LED RBG 5V | [aliexpress](https://fr.aliexpress.com/item/1M-APA102-5050-full-color-led-pixel-strip-IP65-waterproof-30pcs-APA102-5050-LED-M-with/32699550360.html?isOrigTitle=true) |
@@ -13,7 +13,4 @@
 | Magnétomètre | 1.10€ | MAG3110 magnétomètre 3 axes | [Digikey](http://www.digikey.fr/product-detail/fr/freescale-semiconductor-nxp/MAG3110FCR1/MAG3110FCR1CT-ND/3524267) |
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | Alimentation | | buck 5V->3.3V (en attente du cours) | |
-| Connecteur moteurs | | + codeuses : micromatch 8 ? | |
-| Connecteur LED | | 2x micromatch4 | |
-| Connecteur batterie | | + tension batterie et recharge : micromatch 10 ? | |
-| Connecteur recharge | | ? | |
+| Connecteurs | 0.18€ + 0.40€ HT | micromatch 4pins | [mâle Farnell 2473375](http://fr.farnell.com/te-connectivity-amp/2178712-4/connecteur-plug-4-voies-2-rang/dp/2473375), [embase Farnell 2473357](http://fr.farnell.com/te-connectivity-amp/2178711-4/connecteur-rcpt-4-voies-2-rang/dp/2473357) |

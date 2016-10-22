@@ -25,13 +25,13 @@ Ressources notables (consulter le lien ci-dessus) :
 
 [fiche technique](http://www.ti.com/lit/ds/symlink/drv8835.pdf)
 
-### Microcontrôleur STM32F103C6
+### Microcontrôleur STM32F303R6T6
 
-[fiche technique](http://www.st.com/content/ccc/resource/technical/document/datasheet/0d/93/e0/d7/77/bf/4c/54/CD00210843.pdf/files/CD00210843.pdf/jcr:content/translations/en.CD00210843.pdf)
+[fiche technique](http://www.st.com/content/ccc/resource/technical/document/datasheet/group3/38/c6/ca/d1/f7/d5/4e/30/DM00092070/files/DM00092070.pdf/jcr:content/translations/en.DM00092070.pdf)
 
-[manuel de référence](http://www.st.com/content/ccc/resource/technical/document/reference_manual/59/b9/ba/7f/11/af/43/d5/CD00171190.pdf/files/CD00171190.pdf/jcr:content/translations/en.CD00171190.pdf)
+[manuel de référence](http://www.st.com/content/ccc/resource/technical/document/reference_manual/4a/19/6e/18/9d/92/43/32/DM00043574.pdf/files/DM00043574.pdf/jcr:content/translations/en.DM00043574.pdf)
 
-[page de la famille STM32F103 sur le site de ST](http://www.st.com/en/microcontrollers/stm32f103.html?querycriteria=productId=LN1565)
+[page de la famille STM32F303 sur le site de ST](http://www.st.com/en/microcontrollers/stm32f303.html)
 
 ### Roue codeuse
 
