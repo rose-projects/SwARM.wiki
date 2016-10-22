@@ -7,7 +7,7 @@
 
 * [PSSC](pssc)
 * [Choix des composants](composants)
-* [Fiches techniques](datasheets)
+* [Fiches techniques](Fiches Techniques)
 
 ### Présentation du Projet
 
