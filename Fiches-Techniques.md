@@ -16,6 +16,7 @@ Cette page contient des liens vers divers ressources de documentation (fiches te
 ### Module radio et localisation Decawave DWM1000
 
 [annuaire de la documentation](http://www.decawave.com/support)
+[user-manual] (https://drive.google.com/file/d/0B2bpkFNOLdPkSVBQZ0pNM1J1OWc/view?usp=sharing)
 
 Ressources notables (consulter le lien ci-dessus) :
 * DW1000 Datasheet
