@@ -3,8 +3,8 @@
 
 ## Composants
 
-|  Nom  |  Prix  | Description | Référence fournisseur |
-| -------- | ------ |---------------- |------------------------------ |
+|  Nom  |  Prix  | Description | Référence fournisseur | Datasheet |
+| -------- | ------ |---------------- |------------------------------ | ---------------- |
 | Batterie | 9.99€ | Batterie externe 5000mAh sortie 5V/2A | [amazon](https://www.amazon.fr/Batterie-Portable-5000mAh-Entree-Samsung/dp/B015XIFCRE/) |
 | Contrôleur | 2.79€ HT  | STM32F302R6T6 72 MHz, 32KB Flash, 16KB RAM | [Farnell 2060890](http://fr.farnell.com/stmicroelectronics/stm32f302r6t6/mcu-32-bits-cortex-m4-72mhz-lqfp/dp/2424421) |
 | Moteur | 0.69$ | Moto-réducteur 3-12V | [aliexpress](https://fr.aliexpress.com/item/1x-DC3V-6V-DC-Geared-Motor-TT-For-Robot-Smart-Car-Chassis-DIY-Anti-interference/32593375973.html?spm=2114.06010108.3.95.89hJnt&ws_ab_test=searchweb0_0,searchweb201602_1_10056_10065_10068_10055_10054_112_10069_10059_110_111_10073_10017_10072_109_10070_108_10060_10061_10052_10062_10053_10050_10051,searchweb201603_6&btsid=ff1fda5a-ce82-44a7-a678-67c5ac898d47) |
