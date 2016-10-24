@@ -12,4 +12,4 @@ notation :
 | Nom | Type |Description|
 |-----|------|-----------|
 |Huit|C|les robots roulent en forme de 8|
-|étoiles|ME|les robots sont éparpillés, s'allument et s'éteignent avec une durée aléatoire (entre une et plusieurs secondes)|
+|Étoiles|ME|les robots sont éparpillés, s'allument et s'éteignent pour une durée aléatoire d'une à plusieurs secondes|
