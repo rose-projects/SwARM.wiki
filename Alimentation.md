@@ -6,10 +6,10 @@
 ### Rail 3,3V
 #### sortie de batterie (+BugBoost) (LiPo 1 élément)
 
-|élément|Imax|
+|élément|Imax (mA)|
 |-------|----|
-| MCU STM32F302K6 | |
-| Module Decawave DCWM1000 | |
+| MCU STM32F302K6 | 140 |
+| Module Decawave DWM1000 | 64 |
 |||
 |||
 
@@ -18,6 +18,6 @@
 
 |élément|Imax|
 |-------|----|
-|2x Moteurs| |
-|8x LED RGB APA102| |
-|LED IR| |
+| 2x Moteurs | |
+| 8x LED RGB APA102 | 55 (chaque) => 440 |
+| LED IR | |
