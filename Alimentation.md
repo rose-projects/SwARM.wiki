@@ -18,6 +18,6 @@
 
 |élément|Imax|
 |-------|----|
-| 2x Moteurs | |
+| 2x Moteurs |300 (chaque) => 600 |
 | 8x LED RGB APA102 | 55 (chaque) => 440 |
 | LED IR | |
