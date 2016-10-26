@@ -1,7 +1,7 @@
 # SwARM
 #### Swaggy Artistic Robots Matrix.
 
-## Composants
+## Composants électroniques
 
 |  Nom  |  Prix  | Description | Référence fournisseur |
 | -------- | ------ |---------------- |------------------------------ |
@@ -15,3 +15,10 @@
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | Alimentation | | buck 5V->3.3V (en attente du cours) |
 | Connecteurs | 0.18€ + 0.40€ HT | micromatch 4pins | [mâle Farnell 2473375](http://fr.farnell.com/te-connectivity-amp/2178712-4/connecteur-plug-4-voies-2-rang/dp/2473375), [embase Farnell 2473357](http://fr.farnell.com/te-connectivity-amp/2178711-4/connecteur-rcpt-4-voies-2-rang/dp/2473357) |
+
+
+## Composants mécaniques
+
+|  Nom  |  Prix  | Description | Référence fournisseur |
+| -------- | ------ |---------------- |------------------------------ |
+| Bille folle | 2.07$ | Bille PTFE ø20mm | [aliexpress](https://fr.aliexpress.com/item/Free-shipping-30PCS-20mm-diameter-white-diaphragm-pump-ball-teflon-ball-PTFE-ball/32488348881.html) |
