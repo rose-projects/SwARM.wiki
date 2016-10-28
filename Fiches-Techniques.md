@@ -5,9 +5,9 @@
 
 Cette page contient des liens vers divers ressources de documentation (fiches techniques, notes d'application) utiles au projet.
 
-### Magnétomètre MAG3110
+### IMU MPU9250
 
-[fiche technique](http://cache.freescale.com/files/sensors/doc/data_sheet/MAG3110.pdf)
+[fiche technique](https://www.invensense.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
 
 ### LED RBG sur SPI APA102
 
