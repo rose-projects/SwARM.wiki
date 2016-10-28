@@ -6,7 +6,7 @@
 |------|-----------------|------|--------|
 |14/10/2016|Paul||Les composants sont choisis|
 |28/10/2016|Perceval||Le schéma de la carte des robots est fait|
-|04/11/2016|Arnaud||Les motoréducteurs et les codeurs sont choisis|
+|04/11/2016|Arnaud|Fait|Les motoréducteurs et les codeurs sont choisis|
 |04/11/2016|Arnaud||Le PCB est prêt à être fabriqué|
 |11/11/2016|Arnaud||Le modèle CAD de l’armature du robot est fait|
 |18/11/2016|Arnaud||Les composants sont soudés, sous réserve de réception du PCB|
