@@ -4,8 +4,8 @@
 
 |Date|Responsable|État|Objet|
 |------|-----------------|------|--------|
-|14/10/2016|Paul||Les composants sont choisis|
-|28/10/2016|Perceval||Le schéma de la carte des robots est fait|
+|14/10/2016|Paul|Commencé|Les composants sont choisis|
+|28/10/2016|Perceval|Commencé|Le schéma de la carte des robots est fait|
 |04/11/2016|Arnaud|Fait|Les motoréducteurs et les codeurs sont choisis|
 |04/11/2016|Arnaud||Le PCB est prêt à être fabriqué|
 |11/11/2016|Arnaud||Le modèle CAD de l’armature du robot est fait|
