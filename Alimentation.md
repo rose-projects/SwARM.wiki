@@ -3,21 +3,28 @@
 
 ## Alimentation
 
+### Source
+Batterie Li-Ion 1 élément 2050mAh, décharge 2A max., charge 1A max.
+([Farnell 2401856](http://fr.farnell.com/bak/103456a-1s-3m/batterie-lithium-ion-3-7v-2050/dp/2401856))
+
 ### Rail 3,3V
-#### sortie de batterie (+BugBoost) (LiPo 1 élément)
 
 |élément|Imax (mA)|
 |-------|----|
-| MCU STM32F302K6 | 140 |
+| MCU STM32F302 | 100 (48 @72MHz + I/O source/sink) |
 | Module Decawave DWM1000 | 64 |
-|||
-|||
+| 2x roue codeuse | 4 (total) |
+| IMU MPU-9250 | 3.7 |
+| Pont-en-H DRV8835DSSR | 2 |
+| LED IR | 100 |
+
+**Total :** 273.7mA
 
 ### Rail 5V
-#### sortie du Boost
 
 |élément|Imax|
 |-------|----|
 | 2x Moteurs |300 (chaque) => 600 |
 | 8x LED RGB APA102 | 55 (chaque) => 440 |
-| LED IR | |
+
+**Total :** 1040mA
