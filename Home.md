@@ -8,6 +8,7 @@
 * [PSSC](pssc)
 * [Choix des composants](composants)
 * [Fiches techniques](Fiches Techniques)
+* [Besoin en alimentation](Alimentation)
 * [Chorégraphies](Choregraphies)
 
 ### Présentation du Projet
