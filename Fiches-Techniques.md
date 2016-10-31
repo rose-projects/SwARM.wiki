@@ -27,13 +27,13 @@ Ressources notables (consulter le lien ci-dessus) :
 
 [fiche technique](http://www.ti.com/lit/ds/symlink/drv8835.pdf)
 
-### Microcontrôleur STM32F303R6T6
+### Microcontrôleur STM32F302R6T6
 
-[fiche technique](http://www.st.com/content/ccc/resource/technical/document/datasheet/group3/38/c6/ca/d1/f7/d5/4e/30/DM00092070/files/DM00092070.pdf/jcr:content/translations/en.DM00092070.pdf)
+[fiche technique](http://www.st.com/content/ccc/resource/technical/document/datasheet/e4/06/d5/04/58/af/41/14/DM00093333.pdf/files/DM00093333.pdf/jcr:content/translations/en.DM00093333.pdf)
 
-[manuel de référence](http://www.st.com/content/ccc/resource/technical/document/reference_manual/4a/19/6e/18/9d/92/43/32/DM00043574.pdf/files/DM00043574.pdf/jcr:content/translations/en.DM00043574.pdf)
+[manuel de référence](http://www.st.com/content/ccc/resource/technical/document/reference_manual/16/bf/04/cd/f6/25/44/a7/DM00094349.pdf/files/DM00094349.pdf/jcr:content/translations/en.DM00094349.pdf)
 
-[page de la famille STM32F303 sur le site de ST](http://www.st.com/en/microcontrollers/stm32f303.html)
+[page de la famille STM32F302 sur le site de ST](http://www.st.com/en/microcontrollers/stm32f302.html)
 
 ### Roue codeuse
 
@@ -44,3 +44,4 @@ Ressources notables (consulter le lien ci-dessus) :
 #### Phototransistor IR
 
 [fiche technique](http://www.farnell.com/datasheets/2027908.pdf?_ga=1.213085523.692992671.1433420648)
+
