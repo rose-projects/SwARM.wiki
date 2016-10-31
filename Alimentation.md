@@ -26,3 +26,10 @@ Batterie Li-Ion 1 élément 2050mAh, décharge 2A max., charge 1A max.
 | 2x Moteurs |300 (chaque) => 600 |
 | 8x LED RGB APA102 | 55 (chaque) => 440 |
 | **TOTAL** | **1040** |
+
+### Proposition de structure
+
+Compte-tenu des tensions requises, l'architecture suivante sera la plus efficace : 
+
+* Régulateur buck-boost entre la batterie et le rail 3.3V
+* Régulateur boost entre la batterie et le rail 5V
