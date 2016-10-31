@@ -17,14 +17,12 @@ Batterie Li-Ion 1 élément 2050mAh, décharge 2A max., charge 1A max.
 | IMU MPU-9250 | 3.7 |
 | Pont-en-H DRV8835DSSR | 2 |
 | LED IR | 100 |
-
-**Total :** 273.7mA
+| **TOTAL** | **273.7** |
 
 ### Rail 5V
 
-|élément|Imax|
+|élément|Imax (mA)|
 |-------|----|
 | 2x Moteurs |300 (chaque) => 600 |
 | 8x LED RGB APA102 | 55 (chaque) => 440 |
-
-**Total :** 1040mA
+| **TOTAL** | **1040** |
