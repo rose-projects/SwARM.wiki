@@ -15,7 +15,7 @@
 | Module RF | 19.49€ | Module DWM1000 UWB communication et localisation | [Digikey](http://www.digikey.fr/product-detail/fr/decawave-limited/DWM1000/1479-1002-1-ND/4805335) |
 | LED IR | 0.50€ HT for 2 | LED 940nm, 100mA max, Vf=1.6V max | [Farnell 1779662](http://fr.farnell.com/vishay/tsal6200/ir-emitter-940nm-5mm-17deg/dp/1779662) |
 | Alimentation | | (en attente du cours) | |
-| Connecteurs | 0.18€ + 0.40€ HT | micromatch 4pins | [mâle Farnell 2473375](http://fr.farnell.com/te-connectivity-amp/2178712-4/connecteur-plug-4-voies-2-rang/dp/2473375), [embase Farnell 2473357](http://fr.farnell.com/te-connectivity-amp/2178711-4/connecteur-rcpt-4-voies-2-rang/dp/2473357) |
+| Connecteurs | 0.20€ + 0.44€ HT | micromatch 4pins | [mâle Farnell 2473375](http://fr.farnell.com/te-connectivity-amp/2178712-4/connecteur-plug-4-voies-2-rang/dp/2473375), [embase Farnell 2473357](http://fr.farnell.com/te-connectivity-amp/2178711-4/connecteur-rcpt-4-voies-2-rang/dp/2473357) |
 | Connecteurs | 0.22€ + 0.54€ HT | micromatch 6pins | [mâle Farnell 2473376](http://fr.farnell.com/te-connectivity-amp/2178712-6/connecteur-plug-6-voies-2-rang/dp/2473376), [embase Farnell 2473358](http://fr.farnell.com/te-connectivity-amp/2178711-6/connecteur-rcpt-6-voies-2-rang/dp/2473358) |
 | Quartz | 0.22€ HT | Quartz 8MHz, boitier CMS | [Farnell 2508478](http://fr.farnell.com/qantek-technology-corporation/qcs8-00000f18b23m/quartz-8mhz-18pf-12-5mm-x-4-6mm/dp/2508478) |
 
