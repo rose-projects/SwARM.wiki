@@ -26,7 +26,7 @@ notation :
 
 prochain point relatif + norme du vecteur vitesse
 
-## Déroulé des communications
+## Déroulement des communications
 
 1. Le robot s'allume : il envoie une requête au serveur avec son "adresse mac"
 2. Le serveur instancie un nouveau boid associé au robot
