@@ -5,8 +5,8 @@
 
 ### Submodule
 
-Les submodules permettent d'avoir des dépendances dans un dépôts qui sont elles mêmes issues d'autres dépôts.
-Ex : j'ai besoin d'une bibliothèque pour mon projet, je peux l'ajouter dans mon dossier de travail en la clonant depuis sont dépôt github par exemple.
+Les submodules permettent d'avoir des dépendances dans un dépôt qui sont elles-mêmes issues d'autres dépôts.
+Ex : j'ai besoin d'une bibliothèque pour mon projet, je peux l'ajouter dans mon dossier de travail en la clonant depuis son dépôt github par exemple.
 
 ##### cas pratique : ChibiOS dans SwARM
 
@@ -24,9 +24,9 @@ On ajoute ensuite ChibiOS en tant que submodule :
 git submodule add --branch stable_16.1.x git@github.com:ChibiOS/ChibiOS.git
 ```
 
-la commande se comprend assez simplement. Notez que nous clonons la branche stable et non pas master car Giovanni indique que master n'est pas une release. Par défault si la branche n'est pas précisé, c'est master qui est clonée.
+la commande se comprend assez simplement. Notez que nous clonons la branche stable et non pas master car Giovanni indique que master n'est pas une release. Par défaut si la branche n'est pas précisée, c'est master qui est clonée.
 
-on note alors la présence du Dossier ```ChibiOS``` et du fichier ```.gitmodules```  :
+on note alors la présence du dossier ```ChibiOS``` et du fichier ```.gitmodules```  :
 
 ```
 $ cat .gitmodules
@@ -47,7 +47,7 @@ Voilà, c'est tout.
 
 #### Cloner un dépôt qui possède des submodules
 
-On peut cloner directement le dépôt avec les submodules. Mais il faut préciser la branche qui a été initilalisé avec. (sinon on clone master directement, ça n'est pas un problème si le submodule a été ajouté sur la branche master) :
+On peut cloner directement le dépôt avec les submodules. Mais il faut préciser la branche qui a été initialisée avec. (sinon on clone master directement, ça n'est pas un problème si le submodule a été ajouté sur la branche master) :
 
 ```
 git clone --recursive git@github.com:rose-projects/SwARM.git --branch imu
@@ -64,7 +64,7 @@ git checkout imu
 git pull
 ```
 
-une fois les màj téléchargée, on peut initaliser les submodule, dans notre cas il n'y en a qu'un seul : ```ChibiOS``` :
+une fois les màj téléchargées, on peut initialiser les submodule, dans notre cas il n'y en a qu'un seul : ```ChibiOS``` :
 
 ```
 git submodule update --init ChibiOS
