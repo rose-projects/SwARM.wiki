@@ -10,6 +10,8 @@
 * [Fiches techniques](Fiches Techniques)
 * [Besoin en alimentation](Alimentation)
 * [Chorégraphies](Choregraphies)
+* [Les Scénarios Comportementaux](Scenarii)
+* [Aide Git pour Submodule](GitHelp)
 
 ### Présentation du Projet
 
