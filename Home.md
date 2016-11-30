@@ -3,20 +3,21 @@
 [[SwARMlogo.png]]
 #### Swaggy Artistic Robots Matrix.
 
-## Sommaire
+## Summary
 
 * [PSSC](pssc)
-* [Choix des composants](composants)
-* [Fiches techniques](Fiches Techniques)
-* [Besoin en alimentation](Alimentation)
-* [Chorégraphies](Choregraphies)
-* [Les Scénarios Comportementaux](Scenarii)
-* [Aide Git pour Submodule](GitHelp)
+* [Components Choices](components)
+* [Data SHeets](datasheets)
+* [Supply Needs](supply)
+* [Choreographies](choreographies)
+* [Comportemental Scenarii](Scenarii)
+* [Git Help for Submodule](GitHelp)
 
-### Présentation du Projet
+### Project Presentation
 
-SwARM est un projet à but artistique, composé d'un essaim de robots (plusieurs dizaines) capables de danser ensemble. Les robots peuvent se déplacer et s'illuminer de toutes les couleurs.  
-L'objectif de ce wiki est de présenter les aspects techniques au long de la réalisation du projet.
+SwARM is an artistic project, composed of a robots swarm (around twenty).
+Those bots are able to dance all together, they can move and light up to every color of the spectrum.
+The main goal of this wiki is to present technical aspects during the realisation of SwARM
 
-### Architecture du système
+### System Architecture
 [[SwARMarchitecture.png]]
