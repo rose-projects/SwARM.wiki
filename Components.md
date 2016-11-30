@@ -7,7 +7,7 @@
 | ------ | ------- |------------ |------------------- |
 | Battery | 14.06€ HT | Li-Ion 1S 2050mAh  | [Farnell 2401856](http://fr.farnell.com/bak/103456a-1s-3m/batterie-lithium-ion-3-7v-2050/dp/2401856) |
 | Controler | 2.79€ HT  | STM32F302R6T6 72 MHz, 32K Flash, 16K RAM | [Farnell 2060890](http://fr.farnell.com/stmicroelectronics/stm32f302r6t6/mcu-32-bits-cortex-m4-72mhz-lqfp/dp/2424421) |
-| Motor | 0.69$ | Moto-réducteur 3-12V | [aliexpress](https://fr.aliexpress.com/item/1x-DC3V-6V-DC-Geared-Motor-TT-For-Robot-Smart-Car-Chassis-DIY-Anti-interference/32593375973.html?spm=2114.06010108.3.95.89hJnt&ws_ab_test=searchweb0_0,searchweb201602_1_10056_10065_10068_10055_10054_112_10069_10059_110_111_10073_10017_10072_109_10070_108_10060_10061_10052_10062_10053_10050_10051,searchweb201603_6&btsid=ff1fda5a-ce82-44a7-a678-67c5ac898d47) |
+| Motor | 0.69$ | Moto-reductor 3-12V | [aliexpress](https://fr.aliexpress.com/item/1x-DC3V-6V-DC-Geared-Motor-TT-For-Robot-Smart-Car-Chassis-DIY-Anti-interference/32593375973.html?spm=2114.06010108.3.95.89hJnt&ws_ab_test=searchweb0_0,searchweb201602_1_10056_10065_10068_10055_10054_112_10069_10059_110_111_10073_10017_10072_109_10070_108_10060_10061_10052_10062_10053_10050_10051,searchweb201603_6&btsid=ff1fda5a-ce82-44a7-a678-67c5ac898d47) |
 | H-Bridge | 1.36€ HT | Double H-Bridge 1.5A  7V max | [Farnell 2115235] (http://fr.farnell.com/texas-instruments/drv8835dssr/driver-motor-dual-h-bridge-12son/dp/2115235) |
 | LED RGB | 1.85$ for 8 | APA102 LED Strip RBG 5V | [aliexpress](https://fr.aliexpress.com/item/1M-APA102-5050-full-color-led-pixel-strip-IP65-waterproof-30pcs-APA102-5050-LED-M-with/32699550360.html?isOrigTitle=true) |
 | Code Wheel | 0.21€ + 0.13€ HT | radial LED IR + Phototransistor IR 3mm | [Farnell 2449720](http://fr.farnell.com/kingbright/km-4457f3c/ir-emitter-1-6v-940nm-thd/dp/2449720), [Farnell 1716708](http://fr.farnell.com/multicomp/oft-3301/phototransistor-3-0mm-round/dp/1716708) |
@@ -23,4 +23,4 @@
 
 |  Name  |  Price  | Description | Provider Reference |
 | ------ | ------- |------------ |------------------- |
-| crazy ball | 2.07$ | Bille PTFE ø20mm | [aliexpress](https://fr.aliexpress.com/item/Free-shipping-30PCS-20mm-diameter-white-diaphragm-pump-ball-teflon-ball-PTFE-ball/32488348881.html) |
+| crazy ball | 2.07$ | Ball PTFE ø20mm | [aliexpress](https://fr.aliexpress.com/item/Free-shipping-30PCS-20mm-diameter-white-diaphragm-pump-ball-teflon-ball-PTFE-ball/32488348881.html) |

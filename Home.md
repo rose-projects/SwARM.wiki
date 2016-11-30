@@ -7,7 +7,7 @@
 
 * [PSSC](pssc)
 * [Components Choices](components)
-* [Data SHeets](datasheets)
+* [Data Sheets](datasheets)
 * [Supply Needs](supply)
 * [Choreographies](choreographies)
 * [Comportemental Scenarii](Scenarii)

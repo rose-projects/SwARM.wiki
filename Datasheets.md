@@ -19,7 +19,7 @@ Here you can find documentations and resources about all the components : links 
 
 [user-manual](https://drive.google.com/file/d/0B2bpkFNOLdPkSVBQZ0pNM1J1OWc/view?usp=sharing)
 
-Ressources notables (consulter le lien ci-dessus) :
+Significant Resources (consult the link above) :
 * DW1000 Datasheet
 * APS007 Wired Sync RTLS with the DW1000
 
