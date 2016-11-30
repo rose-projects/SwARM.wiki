@@ -2,6 +2,7 @@
 #### Swaggy Artistic Robots Matrix.
 
 ## Git Help
+### for ROSE staff only
 
 ### Submodule
 
