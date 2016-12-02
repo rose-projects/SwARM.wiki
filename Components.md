@@ -19,7 +19,7 @@
 | Connectors | 0.22€ + 0.54€ HT | micromatch 6pins | [male Farnell 2473376](http://fr.farnell.com/te-connectivity-amp/2178712-6/connecteur-plug-6-voies-2-rang/dp/2473376), [embase Farnell 2473358](http://fr.farnell.com/te-connectivity-amp/2178711-6/connecteur-rcpt-6-voies-2-rang/dp/2473358) |
 | Quartz | 0.22€ HT | Quartz 8MHz, CMS | [Farnell 2508478](http://fr.farnell.com/qantek-technology-corporation/qcs8-00000f18b23m/quartz-8mhz-18pf-12-5mm-x-4-6mm/dp/2508478) |
 
-## Composants mécaniques
+## Mechanical components 
 
 |  Name  |  Price  | Description | Provider Reference |
 | ------ | ------- |------------ |------------------- |
