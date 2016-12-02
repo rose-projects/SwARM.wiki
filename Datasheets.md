@@ -1,9 +1,9 @@
 # SwARM
 #### Swaggy Artistic Robots Matrix.
 
-## Project Technical Documentation
+## Technical Documentation
 
-Here you can find documentations and resources about all the components : links to datasheets, application notes... useful to the project
+Here you can find documentations and resources about all the components: links to datasheets, application notes, etc useful to the project.
 
 ### IMU MPU9250
 
@@ -13,13 +13,13 @@ Here you can find documentations and resources about all the components : links 
 
 [Data Sheet](https://cdn-shop.adafruit.com/datasheets/APA102.pdf)
 
-### Radio and Location Module Decawave DWM1000
+### Radio and Localization Module Decawave DWM1000
 
 [documentation directory](http://www.decawave.com/support)
 
 [user-manual](https://drive.google.com/file/d/0B2bpkFNOLdPkSVBQZ0pNM1J1OWc/view?usp=sharing)
 
-Significant Resources (consult the link above) :
+Significant Resources (consult the links above) :
 * DW1000 Datasheet
 * APS007 Wired Sync RTLS with the DW1000
 
