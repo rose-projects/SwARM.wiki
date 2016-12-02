@@ -1,4 +1,4 @@
 # SwARM
 #### Swaggy Artistic Robots Matrix.
 
-## Scenarii
+## Scenarios
