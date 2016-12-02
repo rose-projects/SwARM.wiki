@@ -10,14 +10,14 @@
 * [Data Sheets](datasheets)
 * [Supply Needs](supply)
 * [Choreographies](choreographies)
-* [Comportemental Scenarii](Scenarii)
+* [Comportemental Scenarios](Scenarios)
 * [Git Help for Submodule](GitHelp)
 
 ### Project Presentation
 
-SwARM is an artistic project, composed of a robots swarm (around twenty).
+SwARM is an artistic project, composed of a swarm of robots (around twenty).
 Those bots are able to dance all together, they can move and light up to every color of the spectrum.
-The main goal of this wiki is to present technical aspects during the realisation of SwARM
+The main goal of this wiki is to present technical aspects during the realisation of SwARM.
 
 ### System Architecture
 [[SwARMarchitecture.png]]
