@@ -29,7 +29,7 @@ Battery Li-Ion 1 element 2050mAh, discharge 2A max., charge 1A max.
 
 ### Structure Proposal
 
-Regarding the needed voltage, the following architecture will be the more efficient : 
+Regarding the needed voltage, the following architecture will be the most efficient : 
 
 * buck-boost regulator beteween the battery and the 3.3V rail
 * boost regulator beteween the battery and the 5V rail
