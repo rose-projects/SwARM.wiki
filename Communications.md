@@ -112,7 +112,7 @@ flags : misc flags
 | 0x42 | 0 | RX timestamp (2 LSbytes) | Status flags |
 | ----- | ------ | ------ | --- |
 
-RX timestamp : required for ranging as message are sent ignoring the 9LSbits (see Decawave user manual)
+RX timestamp : required for ranging as message are sent ignoring the 9LSbits of the target TX time (see Decawave user manual)
 Status flags : misc flags, including low battery flag
 
 **Slave beacon send :**
@@ -127,7 +127,7 @@ RB ID : robot short ID
 | 0x42 | 0 | RX timestamp (2 LSbytes) |
 | ----- | ------ | ------ | --- |
 
-RX timestamp : required for ranging as message are sent ignoring the 9LSbits (see Decawave user manual)
+RX timestamp : required for ranging as messages are sent ignoring the 9LSbits of the target TX time (see Decawave user manual)
 
 ### New robot
 
@@ -137,7 +137,7 @@ To join, a robot replies to the message with its STM32 UID, and check in the nex
 | 0x2A | 0xFF | available ID |
 | ---- | ----- | --- |
 
-available ID : the short ID that the robot will use if it replies successfully to this message.
+available ID : the short ID that the robot will use if it replies successfully to this message, or 0 if no ID is available.
 
 **Response :**
 
@@ -145,4 +145,3 @@ available ID : the short ID that the robot will use if it replies successfully t
 | ----- | ------ | ------ | --- |
 
 Decawave part ID : Decawave module part ID register. This isn't used in the radio protocol but allows to retrieve ranging calibration data of the robot.
-
