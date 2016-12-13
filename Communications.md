@@ -19,15 +19,15 @@ The system is composed of :
 
 Here is the typical message sequence with sender (TX) and receiver (RX), robot N1, N2 and N3 are already connected and a new robot has just been added :
 
-|Device|SOF|SB1 read|SB2 read|ranging|ranging|ranging|ranging|ranging|ranging|ranging|...|New 0|New 1|New 2|New 3| 
-|---|----| ---- | ----- | ----- | ----- | ---- | ---- | ----- | ---- | ------ | --- | --- | --- | --- |---|
-| Master beacon  | TX | TX | TX | TX | TX | TX |    |    |    |    | ... | TX | TX | TX | TX |
-| Slave beacon 1 | RX | RX |    |    |    | TX | TX | TX |    |    | ... |    |    |    |    | 
-| Slave beacon 2 | RX |    | RX |    |    |    |    | TX | TX | TX | ... |    |    |    |    |
-| Robot N1       | RX |    |    | RX |    | RX |    | RX |    |    | ... |    |    |    |    |
-| Robot N2       | RX |    |    |    | RX |    | RX |    | RX |    | ... |    |    |    |    |
-| Robot N3       | RX |    |    |    |    | RX |    | RX |    | RX | ... |    |    |    |    |
-| New robot      | RX |    |    |    |    |    |    |    |    |    | ... |    | RX |    |    |
+|Device|SOF|SB1 read|SB2 read|ranging|ranging|ranging|ranging|ranging|ranging|ranging|...|New Robot|
+|---|----| ---- | ----- | ----- | ----- | ---- | ---- | ----- | ---- | ------ | --- | --- |
+| Master beacon  | TX | TX | TX | TX | TX | TX |    |    |    |    | ... | TX | 
+| Slave beacon 1 | RX | RX |    |    |    | TX | TX | TX |    |    | ... |    | 
+| Slave beacon 2 | RX |    | RX |    |    |    |    | TX | TX | TX | ... |    |
+| Robot N1       | RX |    |    | RX |    | RX |    | RX |    |    | ... |    |
+| Robot N2       | RX |    |    |    | RX |    | RX |    | RX |    | ... |    |
+| Robot N3       | RX |    |    |    |    | RX |    | RX |    | RX | ... |    |
+| New robot      | RX |    |    |    |    |    |    |    |    |    | ... | RX |
 
 ## Synchronisation mechanism
 
@@ -96,7 +96,7 @@ Message sent to a robot to do a distance measurement. When sent from master beac
 **Master beacon send :**
 
 | 0x42 | RB ID | H | S | V | last known X (2 bytes) | last known Y (2 bytes) | goal X (2 bytes) | goal Y (2 bytes) | goal speed | flags |
-| ----- | ------ | ------ | --- | --- | --- | --- | --- |
+| ----- | ------ | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
 
 RB ID : robot short ID
 H, S, V : the color of the balloon in the HSV color space
@@ -131,7 +131,7 @@ RX timestamp : required for ranging as message are sent ignoring the 9LSbits (se
 
 ### New robot
 
-Master beacon sends 4 messages at the end of each time frame, for new robots to register and join the system.
+Master beacon sends a message at the end of each time frame, for new robots to register and join the system.
 To join, a robot replies to the message with its STM32 UID, and check in the next SOF if it has actually been added to the connected robot list.
 
 | 0x2A | 0xFF | available ID |
