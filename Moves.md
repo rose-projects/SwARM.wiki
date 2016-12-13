@@ -2,7 +2,6 @@
 
 ## General considerations
 
-* The robots receive on a periodic basis their current position, the position where they must go and the speed vector that they must have. They receive that information on periodic basis.
-* Ideally, if the path to the next position isn't straight they will have a curved trajectory, but we will first we will decompose that movement in two parts. So first the robot will rotate then it will go straight to the next position.
-* The robots will adapt the power of the motors in real-time thanks to the coding wheels' and the IMU's feedbacks.
+* The robots receive on a periodic basis their current position as seen by the server and a set of instructions for their next moves, constituted of a list of distance/speed and orientation of the move.
+* With the the distant/speed and orientation instruction, the robots will move along follow curved trajectories if need be. This will be integrated in a controlled loop, or "asservissement polaire".
 
