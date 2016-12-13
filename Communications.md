@@ -34,7 +34,7 @@ Here is the typical message sequence with sender (TX) and receiver (RX), robot N
 When a new robot is added, or when a robot lose synchronisation, it runs a synchronisation routine :
 
 1. turn on receiver for 50ms, sleep for 500ms (to avoid the module excessive heating) and loop until a SOF is received
-2. wait for the frame's new robot message matching the 2 lowest bits of the STM32 UID
+2. Send a response to the frame's new robot message (last time slot of each frame)
 3. a shorter ID (8 bits) is given to the robot that will be used for communications
 4. the robot listens to the next SOF and check its short ID has been added to the connected robots list. In case of failure, wait a random number of frames and go back to 2.
 
