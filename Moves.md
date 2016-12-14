@@ -15,7 +15,7 @@ If there is some time left for it in the end we will try to control the movement
 
 ## Precisions on the movement
 
-[[MovesSchematics1.jpg]]
+[[MovesSchematic1.jpg]]
 
 * Before moving to the next position, the robot checks if the angle alphaN, angle to perfect orientation is below 45 degrees angle (in absolute value). If it is, then the robot rotates to the perfect angle to face the targetted position.
 * Then the robots robots moves to the next position, ie it rotates and moves at the same time in order to reduce both its angle and distance to the target.
