@@ -1,8 +1,6 @@
 This pages describes how the robots will be driven
--------------------------------------------------
 
 ## General considerations
--------------------------------------------------
 
 * The robots receive on a periodic basis their current position as seen by the server and a set of instructions for their next moves, constituted of a list of distance/speed and orientation of the move. The positions of the robot as seen by  the server and the robot itself are then fused in a way that is to be determined soon.
  
@@ -16,7 +14,6 @@ If there is some time left for it in the end we will try to control the movement
 * With the the distance/speed and orientation instruction, the robots will move along curved trajectories if need be. This will be integrated in a controlled loop, or *asservissement polaire* that will reduce the distance between the robot and the next position and the aim the robot to the face the next position.
 
 ## Precisions on the movement
--------------------------------------------------
 
 [[MovesSchematics1.jpg]]
 
