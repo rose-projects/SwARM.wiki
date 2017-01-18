@@ -5,16 +5,6 @@
 
 This is a (non exhaustive) list of some of the choreographies and several actions that the robots can do.
 
-##### notation : 
-* GC : global choreography
-* EM : emerging movement : used to describe a simple action
-
-| Nom | Type |Description|
-|-----|------|-----------|
-|Eight|GC|robots are moving in an 8 shape|
-|Stars|ME|robots are spread on the field and turn on their light randomly for a few seconds then off|
-
-
 ## Robot Movements
 
 1. straight line
@@ -30,12 +20,6 @@ This is a (non exhaustive) list of some of the choreographies and several action
 ## Moving orders
 
 next relative position + norm of speed vector
-
-## Communication Protocol
-
-1. Robot is turned on : it sends a request to the server with its UID
-2. The server spawns a new boid object in the main software and associates the robot with it.
-3. 
 
 ## Musics
 1. [Ainsi parlait Zarathoustra - Strauss] (https://www.youtube.com/watch?v=heRql5KiLyY) Intro: ~35s
