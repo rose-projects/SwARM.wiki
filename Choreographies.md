@@ -39,5 +39,5 @@ next relative position + norm of speed vector
 
 ## Musics
 1. [Ainsi parlait Zarathoustra - Strauss] (https://www.youtube.com/watch?v=heRql5KiLyY) Intro: ~35s
-2. [Die Roboter- Kraftwerk] (https://www.youtube.com/watch?v=bLY1lYb1Pps) ~30 - 40s: chorus
+2. [The Robots- Kraftwerk] (https://youtu.be/D_8Pma1vHmw?t=73) ~30 - 40s: chorus
 3. [Symphonie n9 - Dvorak] (https://youtu.be/ShmwB7n3H4A?t=36m) Final?
