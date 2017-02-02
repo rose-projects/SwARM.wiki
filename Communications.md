@@ -4,8 +4,8 @@
 
 The system is composed of :
 
-* a **computer** sending orders to perform a dance.
-* up to **N robots** able to move and perform dances (N estimated at 40).
+* a **computer** allowing the user to control the system
+* up to **15 robots** able to move and perform dances.
 * a **master beacon** connected to the computer relaying orders to the robots and ranging.
 * **2 slave beacons** ranging and sending back measurements to the master beacon. 
 
@@ -14,20 +14,18 @@ The system is composed of :
 * Time is divided in frames of constant and pre-defined length (currently 100ms).
 * Each frame is divided into time slots (currently 2ms), containing either no-communication or one message from a beacon a one reply.
 * The master beacon defines timings by periodically sending a start-of-frame (SOF) message.
-* The robots and slave beacons synchronize by searching for SOF and listen for specific time slots after that.
-* Slave beacons use master beacon radio channel to send back measurements and their own channel for ranging with robots
+* The robots and slave beacons synchronize by searching for SOF and enable receiver at specific time slots after that.
 
-Here is the typical message sequence with sender (TX) and receiver (RX), robot N1, N2 and N3 are already connected and a new robot has just been added :
+Here is the typical message sequence with sender (TX) and receiver (RX), robot N1 and N2 are already connected and a new robot has just been added :
 
-|Device|SOF|SB1 read|SB2 read|ranging|ranging|ranging|ranging|ranging|ranging|ranging|...|New Robot|
-|---|----| ---- | ----- | ----- | ----- | ---- | ---- | ----- | ---- | ------ | --- | --- |
-| Master beacon  | TX | TX | TX | TX | TX | TX |    |    |    |    | ... | TX | 
-| Slave beacon 1 | RX | RX |    |    |    | TX | TX | TX |    |    | ... |    | 
-| Slave beacon 2 | RX |    | RX |    |    |    |    | TX | TX | TX | ... |    |
-| Robot N1       | RX |    |    | RX |    | RX |    | RX |    |    | ... |    |
-| Robot N2       | RX |    |    |    | RX |    | RX |    | RX |    | ... |    |
-| Robot N3       | RX |    |    |    |    | RX |    | RX |    | RX | ... |    |
-| New robot      | RX |    |    |    |    |    |    |    |    |    | ... | RX |
+|Device|SOF|SB1 read|SB2 read|ranging|ranging|ranging|ranging|ranging|ranging|...|New Robot|
+|---|----| ---- | ----- | ----- | ----- | ---- | ---- | ----- | ---- | ------ | --- |
+| Master beacon  | TX | TX | TX | TX |    |    | TX |    |    | ... | TX | 
+| Slave beacon 1 | RX | RX |    |    | TX |    |    | TX |    | ... |    | 
+| Slave beacon 2 | RX |    | RX |    |    | TX |    |    | TX | ... |    |
+| Robot N1       | RX |    |    | RX | RX | RX |    |    |    | ... |    |
+| Robot N2       | RX |    |    |    |    |    | RX | RX | RX | ... |    |
+| New robot      | RX |    |    |    |    |    |    |    |    | ... | RX |
 
 ## Synchronisation mechanism
 
@@ -62,18 +60,21 @@ Destination address can be :
 * 0 for master beacon
 * 253 for slave beacon 1
 * 254 for slave beacon 2
-* a short ID from 1 to 40 for a robot
+* a short ID from 1 to 20 for a robot
 * 255 for broadcast 
 
 
 ### Start-of-frame (SOF)
 
-| 0x23 | 0xFF | Session ID | Connected beacons | Connected robot ID 1 | Connected robot ID 2 | ... | Connected robot ID N |
+Sent by master beacon at the beginning of a frame, it sets the time origin for a frame. Precise moments to listen to are computed from this reference by robots and slave beacons. It also broadcasts some data about the system.
+
+| 0x23 | 0xFF | Session ID | Date |  Connected beacons | Connected robot ID 1 | ... | Connected robot ID N |
 | ----- | ------ | ------ | --- | --- | --- | --- | --- |
 
-Session ID : a number chosen randomly when master beacon starts
-Connected beacons : bit 0 : if SB1 is connected, bit 1 : if SB2 is connected
-Connected robot 1..N : list of the short ID of the connected robots. The robot will receive ranging messages in the same order.
+**Session ID :** a number chosen randomly when master beacon starts <br>
+**Date :** shared time in 0.1s, allows robots to synchronise during the dance <br>
+**Connected beacons :** bit 0 : if SB1 is connected, bit 1 : if SB2 is connected <br>
+**Connected robot 1..N :** list of the short ID of the connected robots. The robot will receive ranging messages in the same order.
 
 ### Slave beacon read
 
@@ -95,25 +96,29 @@ Message sent to a robot to do a distance measurement. When sent from master beac
 
 **Master beacon send :**
 
-| 0x42 | RB ID | H | S | V | last known X (2 bytes) | last known Y (2 bytes) | goal X (2 bytes) | goal Y (2 bytes) | goal speed | flags |
-| ----- | ------ | ------ | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0x42 | RB ID | last known X (2 bytes) | last known Y (2 bytes) | flags |
+| ---- | ----- | ---------------------- | ---------------------- | ----- |
 
-RB ID : robot short ID
-H, S, V : the color of the balloon in the HSV color space
-last known X, last known Y : coordinates of the robot measured in the last frame (in cm, 16 bits unsigned)
-goal X, goal Y : goal position of the robot in 100ms (in cm, 16 bits unsigned)
-goal speed : goal speed in 100ms, in arbitrary unit
-flags : misc flags
+**RB ID :** robot short ID <br>
+**last known X, last known Y :** coordinates of the robot measured in the last frame (in cm, 16 bits signed)<br>
+**flags :**
+* bit 0 : Dance enable : 1 if the robot should play the dance, 0 otherwise
+* bit 1 : Write flash : 1 if the robot should write dance data stored in its RAM into its flash
+* bit 2 : Store moves : 1 if the packet contains data about the moves that should be stored in RAM
+* bit 3 : Store colors : 1 if the packet contains data about the colors that should be stored in RAM
+* bit 4 : Clear : clear any data stored in RAM
 
-*Note :* this is highly dependent of the motion control mechanism and may change.
+*Note :* The packet may also contain extra data when download the dance to the robots, depending on the flags
 
 **Response :**
 
 | 0x42 | 0 | RX timestamp (2 LSbytes) | Status flags |
 | ----- | ------ | ------ | --- |
 
-RX timestamp : required for ranging as message are sent ignoring the 9LSbits of the target TX time (see Decawave user manual)
-Status flags : misc flags, including low battery flag
+**RX timestamp :** required for ranging as message are sent ignoring the 9LSbits of the target TX time (see Decawave user manual) <br>
+**Status flags :**
+* bits 0-1 : battery charge flag : 00: VERYLOW, 01: LOW, 10: OK, 11: HIGH
+* bit 2 : Write OK : 1 if the last write in flash has been successfully done
 
 **Slave beacon send :**
 
@@ -127,7 +132,7 @@ RB ID : robot short ID
 | 0x42 | 0 | RX timestamp (2 LSbytes) |
 | ----- | ------ | ------ | --- |
 
-RX timestamp : required for ranging as messages are sent ignoring the 9LSbits of the target TX time (see Decawave user manual)
+**RX timestamp :** required for ranging as messages are sent ignoring the 9LSbits of the target TX time (see Decawave user manual)
 
 ### New robot
 
@@ -137,11 +142,11 @@ To join, a robot replies to the message with its STM32 UID, and check in the nex
 | 0x2A | 0xFF | available ID |
 | ---- | ----- | --- |
 
-available ID : the short ID that the robot will use if it replies successfully to this message, or 0 if no ID is available.
+**available ID :** the short ID that the robot will use if it replies successfully to this message, or 0 if no ID is available.
 
 **Response :**
 
 | 0x2A | 0 | Decawave part ID (3 bytes) |
 | ----- | ------ | ------ | --- |
 
-Decawave part ID : Decawave module part ID register. This isn't used in the radio protocol but allows to retrieve ranging calibration data of the robot.
+**Decawave part ID :** Decawave module part ID register. This isn't used in the radio protocol but allows to retrieve ranging calibration data of the robot.
