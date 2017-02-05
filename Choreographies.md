@@ -18,8 +18,18 @@ This is a (non exhaustive) list of some of the choreographies and several action
 3. spectrum navigation : change color : from one color to another
 
 ## Moving orders
-
-next relative position + norm of speed vector
+                                                                                
+The robot has some limitations in its movements due to his material extension, so we have to give him orders as follow:
+                                                                                
+* Add maximum **40 ticks** to his distance goal every 50ms                      
+* Add maximum **21 ticks** to his angle goal every 50ms                         
+                                                                                
+If you respect these conditions the robot should do a quite precise movement.   
+                                                                                
+One tick on both wheels covers a distance of **0.725 millimeters**.             
+One tick of difference between wheels covers an angle of **0.362 degrees**.     
+                                                                                
+This means that the robot cannot go quicker than **0.6m/s** and still be precise in his movements. We are then not far from our original objective of **0.7m/s**.
 
 ## Musics
 1. [Ainsi parlait Zarathoustra - Strauss] (https://www.youtube.com/watch?v=heRql5KiLyY) Intro: 34s
